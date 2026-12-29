@@ -61,10 +61,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Sonify-Setup.exe
 ```
 
-Version 0.1.0 should show:
+Version 0.1.1 should show:
 
 ```
-54063d97e29a98ea94b9d5c68df892843909be13ba844f8fbbac638865d42069
+fdabfc7440a9c40b18a1cb3d3f91a44a822da10690c3bd0d0328ef863fb7d3fe
 ```
 
 </details>
