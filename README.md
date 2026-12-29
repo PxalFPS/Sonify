@@ -8,6 +8,12 @@
 
 <p align="center">Windows 10 and 11, 64-bit · about 42 MB · no administrator rights needed</p>
 
+<p align="center">
+  <a href="https://github.com/PxalFPS/Sonify/releases/download/v0.1.1/Sonify-launch-4K60.mp4"><img src="images/launch.webp" width="960" alt="Sonify's launch video: the logo, the app window, the command palette, colour themes, picking a speaker and the mini player"></a>
+</p>
+
+<p align="center"><a href="https://github.com/PxalFPS/Sonify/releases/download/v0.1.1/Sonify-launch-4K60.mp4">Download the launch video in 4K, with sound</a> (30 seconds, 115 MB)</p>
+
 ![A playlist in Sonify, with the page taking its colours from the cover](images/playlist.png)
 
 Sonify is a desktop player for your Spotify account, written in Rust. Its window is drawn straight by your graphics card, so there's no web page pretending to be an app. Playing music needs Spotify Premium.
@@ -82,6 +88,6 @@ Found a problem? [Open an issue](https://github.com/PxalFPS/Sonify/issues) and s
 
 Sonify is built on [Spotifast](https://github.com/crmne/spotifast) by Carmine Paolino, with interface ideas and twelve colour themes from [Rustify](https://github.com/Davidonchik/rustify). Both are MIT licensed, and so is Sonify: see [LICENSE](LICENSE) and the [third-party notices](THIRD_PARTY_NOTICES.md).
 
-The songs and covers in the pictures are sample data.
+The songs and covers in the pictures and the launch video are sample data.
 
 Sonify is an independent project. It isn't made by, linked to or endorsed by Spotify AB. Spotify is a trademark of Spotify AB.
