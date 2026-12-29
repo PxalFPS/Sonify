@@ -17,10 +17,20 @@ Rustify, revision baf7bda849a58c1f6532d505a865a6d4c6465f72,
 https://github.com/Davidonchik/rustify, was studied for interface ideas.
 The colours of twelve built-in themes (Catppuccin Mocha to True Black, in
 src/prefs.rs) are taken from its style sheet, and Sonify's style and shape
-settings follow its own. No other Rustify source is included.
+settings follow its own. The Glass style follows the look and the figures of
+its glass, and the backdrop's veil (src/ui/backdrop.rs) is computed as it
+does. No other Rustify source is included.
 
 MIT License. Copyright (c) 2026 Rustify contributors. The terms are those in
 LICENSE.
+
+## rust-glass
+
+The shader of the Glass style (src/ui/glass.frag) is ported from rust-glass
+0.4.0, https://github.com/MasterKPG/rust-glass, as Rustify carries it.
+
+MIT or Apache-2.0. Copyright (c) 2026 Mohammad Amara. The MIT terms are those
+in LICENSE.
 
 ## Rust crates
 

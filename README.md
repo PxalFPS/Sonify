@@ -21,7 +21,7 @@ Sonify is a desktop player for your Spotify account, written in Rust. Its window
 ## What it does
 
 - **Your whole library.** Playlists, folders, Liked Songs, albums, artists and podcasts, with search, sorting, filters and drag and drop.
-- **Three looks.** Glass panels that float over the music's colours, Solid, or Capsule. Add nineteen colour themes, or make your own.
+- **Four looks.** Glass that bends the cover behind it, Mist panels that float over the music's colours, Solid, or Capsule. Add nineteen colour themes, or make your own.
 - **Yours to change.** Accents, corners, spacing, sizes, fonts and layouts, with one button to put it all back.
 - **Command palette.** Press `Ctrl+K` and type a few letters to reach any song, playlist, device, setting or command. `volume 40` works too.
 - **Lyrics, queue and equalizer.** Lyrics follow the song, in the side panel or across the whole window.
@@ -67,10 +67,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Sonify-Setup.exe
 ```
 
-Version 0.1.1 should show:
+Version 0.1.2 should show:
 
 ```
-fdabfc7440a9c40b18a1cb3d3f91a44a822da10690c3bd0d0328ef863fb7d3fe
+f1a833cd163c82dbf56a22c61688746ab213ff435e1c9e4ec47e4964fe500335
 ```
 
 </details>
@@ -78,7 +78,7 @@ fdabfc7440a9c40b18a1cb3d3f91a44a822da10690c3bd0d0328ef863fb7d3fe
 ## Good to know
 
 - This is an early version, tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
-- To play on this PC, Sonify uses Soloist, Spotify's own player for other apps, or a built-in open-source player. Spotify can refuse songs to the built-in one, so Soloist is the better choice.
+- To play on this PC, Sonify uses Soloist, Spotify's own player for other apps, or a built-in open-source player. Spotify can refuse songs to the built-in one, so Soloist is the better choice. The equalizer works only with the built-in one.
 - Spotify limits what new apps may read, so some of its own playlists and recommendations may be missing.
 - You need Spotify Premium, both to play and because Spotify asks for it when you add an app to your account.
 
@@ -86,7 +86,7 @@ Found a problem? [Open an issue](https://github.com/PxalFPS/Sonify/issues) and s
 
 ## Credits and licence
 
-Sonify is built on [Spotifast](https://github.com/crmne/spotifast) by Carmine Paolino, with interface ideas and twelve colour themes from [Rustify](https://github.com/Davidonchik/rustify). Both are MIT licensed, and so is Sonify: see [LICENSE](LICENSE) and the [third-party notices](THIRD_PARTY_NOTICES.md).
+Sonify is built on [Spotifast](https://github.com/crmne/spotifast) by Carmine Paolino, with interface ideas and twelve colour themes from [Rustify](https://github.com/Davidonchik/rustify). Both are MIT licensed, and so is Sonify. The Glass look's shader comes from [rust-glass](https://github.com/MasterKPG/rust-glass) by Mohammad Amara, MIT or Apache-2.0. See [LICENSE](LICENSE) and the [third-party notices](THIRD_PARTY_NOTICES.md).
 
 The songs and covers in the pictures and the launch video are sample data.
 
