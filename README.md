@@ -21,6 +21,7 @@ Sonify is a desktop player for your Spotify account, written in Rust. Its window
 ## What it does
 
 - **Your whole library.** Playlists, folders, Liked Songs, albums, artists and podcasts, with search, sorting, filters and drag and drop.
+- **Your own songs.** Add MP3 and FLAC files, or drop them on the window, and they play, queue and show their covers and lyrics like the rest.
 - **Four looks.** Glass that bends the cover behind it, Mist panels that float over the music's colours, Solid, or Capsule. Add nineteen colour themes, or make your own.
 - **Yours to change.** Accents, corners, spacing, sizes, fonts and layouts, with one button to put it all back.
 - **Command palette.** Press `Ctrl+K` and type a few letters to reach any song, playlist, device, setting or command. `volume 40` works too.
@@ -67,10 +68,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Sonify-Setup.exe
 ```
 
-Version 0.1.2 should show:
+Version 0.1.3 should show:
 
 ```
-f1a833cd163c82dbf56a22c61688746ab213ff435e1c9e4ec47e4964fe500335
+b477851f3b55ce3c004739c96b8ce339e324fc89ea466414e1dadf7548814e6c
 ```
 
 </details>
@@ -78,7 +79,7 @@ f1a833cd163c82dbf56a22c61688746ab213ff435e1c9e4ec47e4964fe500335
 ## Good to know
 
 - This is an early version, tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
-- To play on this PC, Sonify uses Soloist, Spotify's own player for other apps, or a built-in open-source player. Spotify can refuse songs to the built-in one, so Soloist is the better choice. The equalizer works only with the built-in one.
+- To play on this PC, Sonify uses Soloist, Spotify's own player for other apps, or a built-in open-source player. Spotify can refuse songs to the built-in one, so Soloist is the better choice. The equalizer and your own files work only with the built-in one.
 - Spotify limits what new apps may read, so some of its own playlists and recommendations may be missing.
 - You need Spotify Premium, both to play and because Spotify asks for it when you add an app to your account.
 
