@@ -68,10 +68,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Sonify-Setup.exe
 ```
 
-Version 0.1.3 should show:
+Version 0.1.4 should show:
 
 ```
-b477851f3b55ce3c004739c96b8ce339e324fc89ea466414e1dadf7548814e6c
+9b27f498934e857263a9b8f95af096071306ce2027d0394bd308cffba231eaf6
 ```
 
 </details>
@@ -79,7 +79,7 @@ b477851f3b55ce3c004739c96b8ce339e324fc89ea466414e1dadf7548814e6c
 ## Good to know
 
 - This is an early version, tested on Windows 11. It's built for Windows 10 too, but hasn't been tried on one yet.
-- To play on this PC, Sonify uses Soloist, Spotify's own player for other apps, or a built-in open-source player. Spotify can refuse songs to the built-in one, so Soloist is the better choice. The equalizer and your own files work only with the built-in one.
+- To play on this PC, Sonify uses Soloist, Spotify's own player for other apps, or a built-in open-source player. Spotify can refuse songs to the built-in one, so Soloist is the better choice. The built-in one always plays your own files, and the equalizer works only with it.
 - Spotify limits what new apps may read, so some of its own playlists and recommendations may be missing.
 - You need Spotify Premium, both to play and because Spotify asks for it when you add an app to your account.
 
