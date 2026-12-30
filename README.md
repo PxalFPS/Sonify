@@ -6,7 +6,7 @@
   <a href="https://github.com/PxalFPS/Sonify/releases/latest/download/Sonify-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-8245E6?style=for-the-badge" height="42" alt="Download Sonify for Windows"></a>
 </p>
 
-<p align="center">Windows 10 and 11, 64-bit · about 42 MB · no administrator rights needed</p>
+<p align="center">Windows 10 and 11, 64-bit · about 43 MB · no administrator rights needed</p>
 
 <p align="center">
   <a href="https://github.com/PxalFPS/Sonify/releases/download/v0.1.1/Sonify-launch-4K60.mp4"><img src="images/launch.webp" width="960" alt="Sonify's launch video: the logo, the app window, the command palette, colour themes, picking a speaker and the mini player"></a>
@@ -21,11 +21,11 @@ Sonify is a desktop player for your Spotify account, written in Rust. Its window
 ## What it does
 
 - **Your whole library.** Playlists, folders, Liked Songs, albums, artists and podcasts, with search, sorting, filters and drag and drop.
-- **Your own songs.** Add MP3 and FLAC files, or drop them on the window, and they play, queue and show their covers and lyrics like the rest.
+- **Your own songs.** Add MP3 and FLAC files, or drop them on the window, and they play, queue and show their covers and lyrics like the rest. Put them in your playlists beside Spotify songs.
 - **Four looks.** Glass that bends the cover behind it, Mist panels that float over the music's colours, Solid, or Capsule. Add nineteen colour themes, or make your own.
 - **Yours to change.** Accents, corners, spacing, sizes, fonts and layouts, with one button to put it all back.
 - **Command palette.** Press `Ctrl+K` and type a few letters to reach any song, playlist, device, setting or command. `volume 40` works too.
-- **Lyrics, queue and equalizer.** Lyrics follow the song, in the side panel or across the whole window.
+- **Lyrics, queue and equalizer.** Lyrics follow the song, in the side panel or across the whole window. Drag songs in the queue to change what plays next.
 - **Mini player.** Press `Ctrl+M` for a small strip or a large cover that stays on top. Winamp and Windows Media Player skins work as well.
 - **Plays where you want.** On this PC, or on your phone, speakers and TV through Spotify Connect.
 - **Gaming mode.** Sonify does less in the background, and can switch it on by itself when a game fills the screen.
@@ -68,10 +68,10 @@ Run this in PowerShell from the folder with the file:
 Get-FileHash .\Sonify-Setup.exe
 ```
 
-Version 0.1.4 should show:
+Version 0.1.5 should show:
 
 ```
-9b27f498934e857263a9b8f95af096071306ce2027d0394bd308cffba231eaf6
+ba0027ffa6ba24c4a870f6bb4ad359366fc8979246ecdf7a0aa409a9c1722206
 ```
 
 </details>
